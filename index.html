@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced 7-Day Weather App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sky & Animation -->
+<div class="sky">
+  <div class="sun"></div>
+  <div class="cloud cloud1"></div>
+  <div class="cloud cloud2"></div>
+  <div class="cloud cloud3"></div>
+</div>
+
+<div class="app">
+  <h1>🌦 Smart 7-Day Weather</h1>
+
+  <input type="text" id="city" placeholder="Enter city name">
+  <button id="search">Search</button>
+  <button id="gps">📍 My Location</button>
+
+  <!-- Today Weather -->
+  <div class="card">
+    <h2 id="temp">--°C</h2>
+    <p id="desc">---</p>
+    <p id="place"></p>
+    <button id="voiceToday">🎤 Hear Today Weather</button>
+  </div>
+
+  <!-- 7-Day Forecast -->
+  <h3>📅 7-Day Forecast</h3>
+  <div id="forecast"></div>
+  <button id="voiceWeek">🔊 Hear Full Week</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
